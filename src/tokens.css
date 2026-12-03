@@ -1,0 +1,14 @@
+:root {
+  --paper: #faf9f5;
+  --white: #fffefa;
+  --sidebar: #f1f0e9;
+  --ink: #25372f;
+  --muted: #5c695f;
+  --green: #245548;
+  --green-light: #f0f3e9;
+  --line: #e0e3d9;
+  --amber: #87601e;
+  --sans: "Segoe UI", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  --serif: Georgia, "Times New Roman", "Songti SC", serif;
+  color-scheme: light;
+}
